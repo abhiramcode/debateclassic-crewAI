@@ -1,0 +1,25 @@
+[project]
+name = "debateclassic"
+version = "0.1.0"
+description = "debateclassic using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=1.15.10,<2.0.0",
+    "litellm>=1.95.0",
+]
+
+[project.scripts]
+debateclassic = "debateclassic.main:run"
+run_crew = "debateclassic.main:run"
+train = "debateclassic.main:train"
+replay = "debateclassic.main:replay"
+test = "debateclassic.main:test"
+run_with_trigger = "debateclassic.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
